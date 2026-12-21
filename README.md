@@ -8,10 +8,14 @@ Entry for the make.fun bounty [One Image: Rain Starts the Second the Laundry Goe
 
 `main.py` (Python standard library only) writes the single
 1024x1024 entry image to `$MAKEFUN_OUTPUT_DIR/entry.png`
-(default `/output/entry.png`): fresh laundry just pinned on the
-line under a sunny sky, one smug dark cloud parked exactly over
-the last white shirt releasing the first fat raindrops, the owner
-frozen with a clothespin still in his teeth, empty basket at his
-feet. The joke reads at thumbnail size in two seconds.
+(default `/output/entry.png`), validating the embedded JPEG's
+framing, dimensions and size against the gate before writing.
+
+Version 2, upgraded after a round-2 rank drop: the frame splits
+into two weathers — fresh laundry glowing dry in sunshine on the
+left, a wall of rain arriving over the last white shirt on the
+right, one enormous drop splashing dead-center, an orange sock
+already dripping, and the owner frozen mid-pin with a clothespin
+in his teeth. The joke reads at thumbnail size in two seconds.
 
 Run: `python3 main.py`
